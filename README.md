@@ -49,33 +49,63 @@ I focus on understanding the requirement first, then building or recommending a 
 
 ## Selected Projects
 
-### [Personal Portfolio](https://amanjaina.github.io/Portfolio/)
+The following projects are selected from my professional experience for their practical business use, operational value and real-world application.
 
-My professional portfolio showcasing my development work, consulting experience, skills and selected projects.
+### TT&BRU Knowledge Management Portal — Nangia & Co. LLP
 
-**Highlights:** responsive portfolio experience, project presentation and professional profile.
+A centralised web-based portal for organising and managing organisational knowledge and reference documents.
 
-[View source code](https://github.com/AmanJainA/Portfolio)
+- Built a unified repository for documents, reports and multiple file formats, including PDF, Word, PowerPoint, Excel, images and videos.
+- Implemented role-based authentication, document submission, approval workflows and an administrator dashboard.
+- Automated email notifications for document submissions and approval or rejection decisions.
 
-### [ControlDeck](https://github.com/AmanJainA/ControlDeck)
+### Appraisal Management System — RSWM Ltd.
 
-A personal workspace project designed to bring different work areas—such as notes, railway-related work, interview preparation and portfolio administration—into one place.
+An employee performance management system supporting structured, multi-level appraisal reviews.
 
-**Highlights:** dashboard-oriented interface and information organisation.
+- Supported review levels from L1 to L5, with self-assessment and KRA, job description and achievement uploads.
+- Implemented sequential review workflows involving Reporting Managers, HODs and senior management.
+- Enabled plant-wise and business-wise evaluation through role-based approvals and auditable review stages.
 
-### [Aman & Nishu — Wedding Invitation](https://amanjaina.github.io/AmanNishu/card)
+### Visitor Management System — RSWM Ltd.
 
-A personalised wedding website created to share invitation details, functions, schedules and guest information.
+A centralised visitor entry and exit management solution for multiple plant locations.
 
-**Highlights:** event-focused web experience and Supabase-backed content management.
+- Implemented visitor check-in/check-out with photo capture and gatekeeper-managed exit logging.
+- Automated host notifications through email.
+- Provided daily and plant-wise visitor reports through a centralised portal.
 
-[View repository](https://github.com/AmanJainA/AmanNishu)
+### Indra Rasoi System — RSWM Ltd.
 
-### [Railways](https://github.com/AmanJainA/Railways)
+A mobile and web-based platform supporting beneficiary registration and meal-service monitoring.
 
-A web-based document organisation project for accessing and managing railway-related reference files.
+- Enabled beneficiary registration, lunch/dinner tracking and photo capture for quality assurance.
+- Provided administrators with web-based monitoring and operational reporting.
+- Supported transparency and oversight for a government-backed food-service initiative.
 
-**Highlights:** file navigation, document access and filtering by file type.
+### Employee Intranet & Self-Service System — RSWM Ltd.
+
+An employee portal providing centralised access to workplace information and HR services.
+
+- Enabled employees to access salary slips, attendance, leave, loans, PF, LTA, income-tax details and company policies.
+- Digitised correction requests, complaints and service requests through HR/HOD approval workflows.
+- Included internal activity galleries and centralised access to employee information and certificates.
+
+### Online Examination System — RSWM Ltd.
+
+A multi-college examination platform supporting assessment and recruitment activities.
+
+- Managed institutions, student streams and question banks through an administrative portal.
+- Supported online examinations, real-time monitoring and submissions across multiple locations.
+- Automated candidate shortlisting for scores of 40% or above and enabled college-wise Excel/PDF result exports.
+
+### IT Assets Management System — RSWM Ltd.
+
+A centralised system for tracking IT assets and their service history.
+
+- Maintained asset allocation, ownership, location and maintenance records.
+- Implemented unique asset tagging and service-call categorisation.
+- Improved visibility for asset tracking, service coordination and audit requirements.
 
 ## Consulting & Data Analytics
 
@@ -110,9 +140,10 @@ Earlier corporate experience involving business and operational responsibilities
 
 ## Education
 
-- **M.A. in History** — Indira Gandhi National Open University (IGNOU), 2025
-- **Bachelor of Education (B.Ed.)** — Satyam College of Education, 2024
-- **B.A. (Hons.) in History** — University of Delhi, 2022
+- **Master of Computer Applications (MCA)** — Sangam University, Bhilwara | 2017–2020 | **6.91 CGPA**
+- **Bachelor of Computer Applications (BCA)** — MDS University, Ajmer | 2014–2017 | **61%**
+- **Senior Secondary (RBSE Board)** | 2013–2014
+- **Secondary (RBSE Board)** | 2011–2012
 
 ## Connect
 
