@@ -1,128 +1,129 @@
+<div align="center">
+
 # Aman Jain
 
-<p align="center">
-  <strong>Full Stack Developer | Consultant & Data Analyst</strong><br/>
-  Building practical digital solutions through software engineering, data and business understanding.
-</p>
+### Full Stack Developer · Consultant & Data Analyst
 
-<p align="center">
-  <a href="https://amanjaina.github.io/Portfolio/"><strong>Portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/aman-jain-269684184/">LinkedIn</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/AmanJainA">GitHub</a>
-</p>
+I build digital products and practical solutions by combining software development, data analysis and business understanding.
+
+[Portfolio](https://amanjaina.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/aman-jain-269684184/) · [GitHub](https://github.com/AmanJainA)
+
+</div>
 
 ---
 
-## About Me
+## Profile
 
-I am a Full Stack Developer and Consultant & Data Analyst with 6+ years of experience across software development, data analysis, business analysis and management consulting.
+Full Stack Developer and Consultant & Data Analyst with **6+ years of experience** across software development, data analysis, business analysis and management consulting.
 
-I enjoy turning requirements and ideas into useful digital products. My work spans web application development, responsive interfaces, database-backed solutions, data analysis and business research. I also contribute to public-sector consulting assignments involving the Railway Board and the Traffic Transportation & Business Research Unit (TT&BRU), supporting commercial studies, stakeholder consultations, field research, reporting and digital transformation initiatives.
+My work brings together two complementary areas:
 
-I bring together a developer's focus on implementation and a consultant's focus on the problem a solution needs to solve.
+- **Software engineering:** developing responsive web applications, interfaces, dashboards and database-backed solutions.
+- **Consulting and analytics:** supporting research, commercial studies, stakeholder consultations, field surveys, data interpretation and reporting.
 
-## Technical Stack
+In my current role at **Nangia & Co. LLP**, within Government & Public Sector Advisory, I contribute to Railway Board and **Traffic Transportation & Business Research Unit (TT&BRU)** assignments. This includes research and analysis across railway transportation, parcel services, commercial opportunities and digital transformation.
 
-| Area | Technologies & Tools |
+I focus on understanding the requirement first, then building or recommending a solution that is useful, maintainable and practical.
+
+## Technical Skills
+
+| Category | Technologies and Tools |
 |---|---|
-| Frontend | React, JavaScript, HTML5, CSS3 |
-| UI & Interaction | Bootstrap, Bootstrap Icons, Font Awesome, Lucide, Motion for React |
-| Backend & Data | Supabase, PostgreSQL, PHP |
-| Application Development | Responsive web applications, dashboards, content management workflows |
-| Other Technologies | Flutter |
-| Development Workflow | Git, GitHub, npm, GitHub Pages |
+| **Frontend** | React, JavaScript, HTML5, CSS3 |
+| **UI and Styling** | Bootstrap, Bootstrap Icons, Font Awesome, Lucide |
+| **Motion and Interaction** | Motion for React |
+| **Backend and Database** | PHP, Supabase, PostgreSQL |
+| **Application Development** | Flutter, Dart |
+| **Tools and Workflow** | Git, GitHub, npm, GitHub Pages |
 
-*Technologies are listed to reflect my development experience and areas of work; project-specific stacks are identified in each project.*
+*The technologies above reflect tools used across my development work and projects. Individual project implementations may use a subset of this stack.*
 
-## Core Engineering Capabilities
+## What I Work On
 
-- **Frontend engineering** — building responsive, accessible and user-focused interfaces.
-- **Application development** — translating requirements into practical web applications and digital tools.
-- **Backend and database integration** — working with application data, PostgreSQL and Supabase services.
-- **Dashboards and content workflows** — creating interfaces to organise, manage and present information.
-- **Problem analysis** — understanding user and business requirements before shaping a technical solution.
-- **Delivery and collaboration** — using Git and GitHub to manage code and publish web projects.
+- **Web application development** — building responsive interfaces and application features.
+- **Frontend development** — translating designs and requirements into clear user experiences.
+- **Backend and database integration** — connecting applications with data and backend services.
+- **Dashboards and information systems** — organising information for easier access and management.
+- **Data analysis and reporting** — interpreting information and presenting findings clearly.
+- **Business and requirements analysis** — understanding operational needs and translating them into actionable solutions.
 
-## Featured Projects
+## Selected Projects
 
 ### [Personal Portfolio](https://amanjaina.github.io/Portfolio/)
 
-A professional portfolio presenting my development skills, consulting experience, selected work and career profile.
+My professional portfolio showcasing my development work, consulting experience, skills and selected projects.
 
-**Focus:** React-based frontend, responsive presentation and portfolio content management.
+**Highlights:** responsive portfolio experience, project presentation and professional profile.
 
-**Repository:** [AmanJainA/Portfolio](https://github.com/AmanJainA/Portfolio)
+[View source code](https://github.com/AmanJainA/Portfolio)
 
 ### [ControlDeck](https://github.com/AmanJainA/ControlDeck)
 
-A centralised personal workspace concept bringing together areas such as notes, railway work, interview preparation and portfolio administration.
+A personal workspace project designed to bring different work areas—such as notes, railway-related work, interview preparation and portfolio administration—into one place.
 
-**Focus:** Dashboard experience, information organisation and connected application workflows.
+**Highlights:** dashboard-oriented interface and information organisation.
 
-### [Aman & Nishu — Wedding Platform](https://github.com/AmanJainA/AmanNishu)
+### [Aman & Nishu — Wedding Invitation](https://amanjaina.github.io/AmanNishu/card)
 
-A personalised wedding invitation website designed to present event details, schedules and guest-facing information in a cohesive digital experience.
+A personalised wedding website created to share invitation details, functions, schedules and guest information.
 
-**Focus:** Responsive web experience, event content and Supabase-backed content management.
+**Highlights:** event-focused web experience and Supabase-backed content management.
+
+[View repository](https://github.com/AmanJainA/AmanNishu)
 
 ### [Railways](https://github.com/AmanJainA/Railways)
 
-A document organisation project for working with railway-related files and reference material.
+A web-based document organisation project for accessing and managing railway-related reference files.
 
-**Focus:** File navigation, document access and file-type filtering.
+**Highlights:** file navigation, document access and filtering by file type.
 
 ## Consulting & Data Analytics
 
-Alongside software development, I work on research and analytical assignments that connect operational information with business decisions.
+My public-sector consulting work involves research and analysis to support operational and commercial decision-making.
 
-Areas of contribution include:
+**Areas of work include:**
 
-- Business and commercial research
-- Data analysis, interpretation and reporting
 - Railway transportation and parcel-sector studies
-- Freight market and logistics-related research
+- Commercial research and business development
+- Freight market and logistics research
+- Data analysis, interpretation and report preparation
 - Stakeholder consultations and field surveys
-- Policy review and digital transformation support
+- Policy review and digital transformation initiatives
 
-My consulting experience helps me understand operational context, structure requirements and communicate findings clearly—skills I bring into software and product development as well.
+I work with operational information, stakeholder inputs and research findings to help develop structured, evidence-based recommendations.
 
 ## Professional Experience
 
-**Consultant & Data Analyst — Senior Associate**  
-*Nangia & Co. LLP | Government & Public Sector Advisory*
+**Nangia & Co. LLP**  
+*Senior Associate — Consultant & Data Analyst*  
+Government & Public Sector Advisory
 
-Working on public-sector consulting assignments, including Railway Board / TT&BRU-related research, commercial studies, data analysis, stakeholder engagement and reporting.
+- Contribute to Railway Board / TT&BRU consulting assignments.
+- Support commercial studies, business research and data analysis.
+- Participate in stakeholder consultations, field research and report preparation.
+- Work on railway-sector opportunities, operational assessments and digital transformation initiatives.
 
-My broader experience also includes business analysis and operational exposure in the corporate sector.
+**RSWM Limited — LNJ Group**  
+*Executive / Senior Executive*
 
-## Engineering Approach
-
-I value solutions that are:
-
-- **Useful:** built around a clearly understood user or business need.
-- **Maintainable:** structured so that features can be improved over time.
-- **Usable:** intuitive, responsive and consistent across devices.
-- **Data-aware:** designed to handle information clearly and reliably.
-- **Practical:** focused on solving the problem without unnecessary complexity.
+Earlier corporate experience involving business and operational responsibilities.
 
 ## Education
 
-- **M.A. in History** — Indira Gandhi National Open University (IGNOU)
-- **B.Ed.** — Satyam College of Education
-- **B.A. (Hons.) in History** — University of Delhi
+- **M.A. in History** — Indira Gandhi National Open University (IGNOU), 2025
+- **Bachelor of Education (B.Ed.)** — Satyam College of Education, 2024
+- **B.A. (Hons.) in History** — University of Delhi, 2022
 
-## Explore & Connect
+## Connect
 
-- **Live Portfolio:** https://amanjaina.github.io/Portfolio/
-- **GitHub:** https://github.com/AmanJainA
-- **LinkedIn:** https://www.linkedin.com/in/aman-jain-269684184/
+- **Portfolio:** [amanjaina.github.io/Portfolio](https://amanjaina.github.io/Portfolio/)
+- **GitHub:** [github.com/AmanJainA](https://github.com/AmanJainA)
+- **LinkedIn:** [linkedin.com/in/aman-jain-269684184](https://www.linkedin.com/in/aman-jain-269684184/)
 
-For project discussions, collaboration or professional opportunities, feel free to connect.
+Open to meaningful conversations around software development, data analytics, consulting and technology-led problem solving.
 
 ---
 
-<p align="center">
-  <sub>Designed and developed by Aman Jain.</sub>
-</p>
+<div align="center">
+  <sub>Designed and maintained by Aman Jain.</sub>
+</div>
