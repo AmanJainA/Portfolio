@@ -141,8 +141,8 @@ Earlier corporate experience involving business and operational responsibilities
 
 ## Education
 
-- **Master of Computer Applications (MCA)** — Sangam University, Bhilwara | 2017–2020 | **6.91 CGPA**
-- **Bachelor of Computer Applications (BCA)** — MDS University, Ajmer | 2014–2017 | **61%**
+- **Master of Computer Applications (MCA)** — Sangam University, Bhilwara | 2017–2020
+- **Bachelor of Computer Applications (BCA)** — MDS University, Ajmer | 2014–2017
 - **Senior Secondary (RBSE Board)** | 2013–2014
 - **Secondary (RBSE Board)** | 2011–2012
 
