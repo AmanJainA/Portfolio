@@ -29,14 +29,15 @@ I focus on understanding the requirement first, then building or recommending a 
 
 | Category | Technologies and Tools |
 |---|---|
-| **Frontend** | React, JavaScript, HTML5, CSS3 |
-| **UI and Styling** | Bootstrap, Bootstrap Icons, Font Awesome, Lucide |
-| **Motion and Interaction** | Motion for React |
-| **Backend and Database** | PHP, Supabase, PostgreSQL |
-| **Application Development** | Flutter, Dart |
-| **Tools and Workflow** | Git, GitHub, npm, GitHub Pages |
+| **Programming Languages** | PHP, SQL, JavaScript, Dart, C/C++, Java (Basic) |
+| **Frontend Development** | HTML5, CSS3, Bootstrap, jQuery, AJAX, React.js |
+| **Backend & API Development** | PHP (OOP & MVC), RESTful APIs, Node.js (Basic) |
+| **Databases** | MySQL, Microsoft SQL Server, IBM DB2, Firebase |
+| **Mobile Development** | Flutter, Android Studio |
+| **Development & Productivity Tools** | GitHub, Visual Studio Code, XAMPP, Postman |
+| **Design & Documentation** | Adobe Photoshop, Canva, Microsoft Office |
 
-*The technologies above reflect tools used across my development work and projects. Individual project implementations may use a subset of this stack.*
+*Skills are listed in line with the technologies and tools documented in my CV.*
 
 ## What I Work On
 
