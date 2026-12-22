@@ -2,15 +2,15 @@
 
 <p align="center">
   <strong>Full Stack Developer · Consultant & Data Analyst</strong><br/>
-  A portfolio showcasing software development, data analysis, business research and consulting work.
+  Bringing together technology, data and consulting to solve practical business problems.
 </p>
 
 <p align="center">
   <a href="https://amanjaina.github.io/Portfolio/"><strong>View Live Portfolio ↗</strong></a>
   ·
-  <a href="https://github.com/AmanJainA/Portfolio">Source Repository</a>
-  ·
   <a href="https://www.linkedin.com/in/aman-jain-269684184/">LinkedIn</a>
+  ·
+  <a href="https://github.com/AmanJainA">GitHub</a>
 </p>
 
 ---
@@ -19,76 +19,42 @@
 
 I am a Full Stack Developer and Consultant & Data Analyst with 6+ years of experience across software development, data analysis, business analysis and management consulting.
 
-My work brings together technology, research and problem-solving — from building web applications and digital solutions to analysing data, supporting business decisions and contributing to consulting assignments in the public sector.
+My work combines technology with research and practical problem-solving. I contribute to consulting assignments involving the Railway Board and the Traffic Transportation & Business Research Unit (TT&BRU), including business research, commercial studies, data analysis, stakeholder consultations, field surveys, report preparation and digital transformation initiatives.
 
-This portfolio presents my professional journey, technical capabilities, selected projects, education and experience.
+Alongside consulting, I build web applications and digital tools that make information easier to manage, understand and use.
 
-## What you'll find
+## Areas of Work
 
-- **Profile & introduction** — professional overview and areas of focus.
-- **Technical skills** — development technologies, tools and analytical capabilities.
-- **Consulting & analysis** — business research, stakeholder engagement, data analysis and reporting.
-- **Projects** — selected work across web development and application development.
-- **Experience & education** — career journey and academic background.
-- **Contact & social links** — ways to connect and collaborate.
+- **Consulting & business research** — research, commercial assessments, operational reviews and structured problem-solving.
+- **Data analysis & reporting** — analysing information, developing meaningful insights and presenting findings for decision-making.
+- **Railway sector assignments** — supporting studies related to transportation, parcel services, freight markets, logistics and policy-related initiatives.
+- **Stakeholder engagement** — coordinating with stakeholders, capturing requirements and supporting consultations.
+- **Full stack development** — designing and developing responsive web applications and practical digital solutions.
 
-## Technology
+## Technical Skills
 
-The portfolio is built with:
+- **Development:** React, JavaScript, PHP, HTML5 and CSS3
+- **UI & styling:** Bootstrap, Bootstrap Icons, Font Awesome and Lucide
+- **Application development:** Responsive web interfaces, dashboards and admin workflows
+- **Backend & database:** Supabase and PostgreSQL
+- **Tools & workflow:** Git, GitHub and data/reporting tools
 
-- **Frontend:** React 19, JavaScript, HTML5 and CSS3
-- **UI & styling:** Bootstrap 5, Bootstrap Icons, Font Awesome and Lucide
-- **Motion:** Motion for React
-- **Backend services:** Supabase (PostgreSQL and JavaScript client)
-- **Deployment:** GitHub Pages
+## What This Portfolio Showcases
 
-## Portfolio CMS
+- Professional profile and areas of expertise
+- Technical skills and development capabilities
+- Consulting, research and analytical work
+- Selected software and application projects
+- Professional experience and education
+- Contact and professional links
 
-The project includes a separate admin interface for managing portfolio content, including profile information, skills, projects, education, work experience, social links and contact enquiries.
+## Live Website
 
-Open the admin interface at:
-
-[`/Portfolio/admin`](https://amanjaina.github.io/Portfolio/admin)
-
-Access is restricted to authorised credentials. Do not share admin credentials or place secrets, service-role keys or private tokens in the public repository.
-
-## Repository structure
-
-- `main` — application source code and development work.
-- `gh-pages` — production build published through GitHub Pages.
-
-The published site is available at:
+The portfolio is published using GitHub Pages:
 
 **https://amanjaina.github.io/Portfolio/**
 
-## Run locally
-
-Make sure Node.js and npm are installed.
-
-```bash
-git clone https://github.com/AmanJainA/Portfolio.git
-cd Portfolio
-npm install
-npm start
-```
-
-The development server will start at `http://localhost:3000`.
-
-## Build & deploy
-
-Create an optimised production build:
-
-```bash
-npm run build
-```
-
-Deploy the build to the `gh-pages` branch:
-
-```bash
-npm run deploy
-```
-
-The deployment script builds the React application and publishes the generated `build` directory.
+This repository's `gh-pages` branch contains the published website files.
 
 ## Connect
 
