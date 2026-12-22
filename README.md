@@ -182,14 +182,38 @@ I work with operational information, stakeholder inputs and research findings to
 
 ---
 
-## Education
+## 🎓 Education
 
-| Qualification | Institution | Year |
-|---|---|---|
-| **Master of Computer Applications (MCA)** | Sangam University, Bhilwara | 2017–2020 |
-| **Bachelor of Computer Applications (BCA)** | MDS University, Ajmer | 2014–2017 |
-| **Senior Secondary** | RBSE Board | 2013–2014 |
-| **Secondary** | RBSE Board | 2011–2012 |
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>🎓 Master of Computer Applications</h3>
+        <strong>Sangam University</strong><br/>
+        Bhilwara, Rajasthan<br/>
+        <sub><code>2017 — 2020</code></sub>
+      </td>
+      <td width="50%" valign="top">
+        <h3>💻 Bachelor of Computer Applications</h3>
+        <strong>MDS University</strong><br/>
+        Ajmer, Rajasthan<br/>
+        <sub><code>2014 — 2017</code></sub>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>📘 Senior Secondary</h3>
+        <strong>RBSE Board</strong><br/>
+        <sub><code>2013 — 2014</code></sub>
+      </td>
+      <td width="50%" valign="top">
+        <h3>📗 Secondary</h3>
+        <strong>RBSE Board</strong><br/>
+        <sub><code>2011 — 2012</code></sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
